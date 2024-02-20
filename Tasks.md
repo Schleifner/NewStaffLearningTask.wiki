@@ -3,7 +3,7 @@
 1. differentiate QEMU in user-mode and system-mode
 2. setup coding environment with aarch64-linux-gnu and qemu
 3. implement functions with arm64 assembly language:  
-**mix-compiling: caller in main with C and callee functions with Assembly**   
+**cross-compiling: caller in main with C and callee functions with Assembly**   
 >     abs(Absolute value)  
 >     memset  
 >     getSum(Calculate the sum from 0 to n)  
