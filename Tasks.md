@@ -35,12 +35,12 @@
 >     QuickSort algorithm  
 3. add test and CI pipeline  
 
-## Others
+## Tools  
+[Compile online](https://godbolt.org/) compile you code in different platform with different compiler  
 
-reference:  
-Compile online  https://godbolt.org/    
-Cmake  https://subingwen.cn/cmake/CMake-primer/index.html  
-Node.js  https://cloud.tencent.com/developer/article/1037475  
-Linker  https://jia.je/software/2023/05/06/linker/  
-DAP  https://microsoft.github.io/debug-adapter-protocol/overview  
-LLVM tutorial  https://llvm.org/docs/tutorial/
+## Optional Learning Tutorials    
+[Cmake](https://subingwen.cn/cmake/CMake-primer/index.html) learn how to use the cmake toolchain to compile a project.  
+[Node.js](https://cloud.tencent.com/developer/article/1037475 ) help to understanding the underlying principles of Node.js.  
+[Linker](https://jia.je/software/2023/05/06/linker/)  learn how the linker process works.  
+[DAP](https://microsoft.github.io/debug-adapter-protocol/overview) standardize an abstract protocol for how a development tool communicates with concrete debuggers.  
+[LLVM tutorial](https://llvm.org/docs/tutorial/)  a learning project for better understand how compiler works.  
