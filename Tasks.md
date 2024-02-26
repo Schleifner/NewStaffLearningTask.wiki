@@ -16,7 +16,7 @@
 1. learn wasm and wat(WebAssembly Text Format)  
    "https://webassembly.github.io/spec/core/text/index.html" is worthy of reference
 2. learn wasm toolchain like wasm2wat, wat2wasm,
-3. implement functions with arm64 assembly language:  
+3. implement functions with  WebAssembly language:  
  **caller webassembly module instance with typescript and callee functions with WAT**  
 >     abs(Absolute value)  
 >     memset  
@@ -42,5 +42,3 @@
 [Cmake](https://subingwen.cn/cmake/CMake-primer/index.html) learn how to use the cmake toolchain to compile a project.  
 [Node.js](https://cloud.tencent.com/developer/article/1037475 ) help to understanding the underlying principles of Node.js.  
 [Linker](https://jia.je/software/2023/05/06/linker/)  learn how the linker process works.  
-[DAP](https://microsoft.github.io/debug-adapter-protocol/overview) standardize an abstract protocol for how a development tool communicates with concrete debuggers.  
-[LLVM tutorial](https://llvm.org/docs/tutorial/)  a learning project for better understand how compiler works.  
