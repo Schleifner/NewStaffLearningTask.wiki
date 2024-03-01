@@ -1,3 +1,5 @@
+**Tip: Add clangd extension in vscode for code formatting**
+
 ## Arm Assembly language
 
 1. differentiate QEMU in user-mode and system-mode
